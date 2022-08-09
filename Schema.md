@@ -5,7 +5,7 @@
 | `username`        | string        | not null, indexed, unique |
 | `email`           | string        | not null, indexed, unique |
 | `password_digest` | string        | not null                  |
-| `session token`   | string        | not null, indexed, unique |
+| `session_token`   | string        | not null, indexed, unique |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
@@ -20,12 +20,14 @@
 | `address`       | string        | not null                  |
 | `city`          | string        | not null                  |
 | `state`         | string        | not null                  |
-| `zip_code`      | string        | not null                  |
-| `phone_number`  | string        |                           |
+| `zipCode`       | string        | not null                  |
+| `phoneNumber`   | string        |                           |
 | `website`       | string        |                           |
 | `cost`          | string        | not null                  |
-| `created_at`    | datetime      | not null                  |
-| `updated_at`    | datetime      | not null                  |
+| `open`          | datetime      | not null                  |
+| `close`         | datetime      | not null                  |
+| `createdAt`     | datetime      | not null                  |
+| `updatedAt`     | datetime      | not null                  |
 
 * business has many reviews
 
@@ -34,12 +36,12 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `body`          | string        | not null                       |
+| `reviewText`    | string        | not null                       |
 | `rating`        | integer       | not null                       |
-| `user_id`       | integer       | not null, indexed, foreign key |
-| `business_id`   | integer       | not null, indexed, foreign key |
-| `created_at`    | datetime      | not null                       |
-| `updated_at`    | datetime      | not null                       |
+| `userId`        | integer       | not null, indexed, foreign key |
+| `businessId`    | integer       | not null, indexed, foreign key |
+| `createdAt`     | datetime      | not null                       |
+| `updatedAt`     | datetime      | not null                       |
 
 * review belongs to a user
 * review belongs to a business
