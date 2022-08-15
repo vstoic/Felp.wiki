@@ -20,12 +20,12 @@
 | `address`       | string        | not null                  |
 | `city`          | string        | not null                  |
 | `state`         | string        | not null                  |
-| `zipCode`       | string        | not null                  |
-| `phoneNumber`   | string        |                           |
+| `zip_code`      | string        | not null                  |
+| `phone_number`  | integer       |                           |
 | `website`       | string        |                           |
-| `cost`          | string        | not null                  |
-| `open`          | datetime      | not null                  |
-| `close`         | datetime      | not null                  |
+| `cost`          | integer       | not null                  |
+| `open`          | string        | not null                  |
+| `close`         | string        | not null                  |
 | `createdAt`     | datetime      | not null                  |
 | `updatedAt`     | datetime      | not null                  |
 
@@ -36,10 +36,10 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `reviewText`    | string        | not null                       |
+| `review_body`   | string        | not null                       |
 | `rating`        | integer       | not null                       |
-| `userId`        | integer       | not null, indexed, foreign key |
-| `businessId`    | integer       | not null, indexed, foreign key |
+| `user_id`       | integer       | not null, indexed, foreign key |
+| `business_id`   | integer       | not null, indexed, foreign key |
 | `createdAt`     | datetime      | not null                       |
 | `updatedAt`     | datetime      | not null                       |
 
