@@ -25,9 +25,9 @@
 
 ## 8. Production ReadMe (7/26/22, 0.5 days)
 
-## 9. Bonus: Upload image
-* Users can attach photos with their reviews
+## 9. Bonus: improved search/sort
 * Users can also filter out businesses based on distance
+* Users can search businesses faster
 
 13.5 days
 
